@@ -1,0 +1,377 @@
+Board Size: 5x5
+Nodes Expanded: 104
+Solution Depth: 52
+Time: 0.000498s
+
+Solution Path:
+Step 0:
+R R R E E 
+R R R E E 
+R R S B B 
+E E B B B 
+E E B B B 
+
+Step 1:
+R R R E E 
+R R R E E 
+R S R B B 
+E E B B B 
+E E B B B 
+
+Step 2:
+R R R E E 
+R R R E E 
+R B R S B 
+E E B B B 
+E E B B B 
+
+Step 3:
+R R R E E 
+R R R E E 
+R B R B S 
+E E B B B 
+E E B B B 
+
+Step 4:
+R R R E E 
+R R R E E 
+R B S B R 
+E E B B B 
+E E B B B 
+
+Step 5:
+R R R E E 
+R R R E E 
+S B R B R 
+E E B B B 
+E E B B B 
+
+Step 6:
+R R R E E 
+R R R E E 
+B S R B R 
+E E B B B 
+E E B B B 
+
+Step 7:
+R R R E E 
+R R R E E 
+B B R S R 
+E E B B B 
+E E B B B 
+
+Step 8:
+R R R E E 
+R R R E E 
+B B R B R 
+E E B S B 
+E E B B B 
+
+Step 9:
+R R R E E 
+R R R E E 
+B B R B R 
+E E B B B 
+E E B S B 
+
+Step 10:
+R R R E E 
+R R R E E 
+B B R B R 
+E E B B B 
+E E B B S 
+
+Step 11:
+R R R E E 
+R R R E E 
+B B R B S 
+E E B B B 
+E E B B R 
+
+Step 12:
+R R R E E 
+R R R E E 
+B B S B R 
+E E B B B 
+E E B B R 
+
+Step 13:
+R R R E E 
+R R R E E 
+B B B B R 
+E E S B B 
+E E B B R 
+
+Step 14:
+R R R E E 
+R R S E E 
+B B B B R 
+E E R B B 
+E E B B R 
+
+Step 15:
+R R R E E 
+R S R E E 
+B B B B R 
+E E R B B 
+E E B B R 
+
+Step 16:
+R R R E E 
+S R R E E 
+B B B B R 
+E E R B B 
+E E B B R 
+
+Step 17:
+S R R E E 
+R R R E E 
+B B B B R 
+E E R B B 
+E E B B R 
+
+Step 18:
+B R R E E 
+R R R E E 
+S B B B R 
+E E R B B 
+E E B B R 
+
+Step 19:
+B R R E E 
+R R R E E 
+B S B B R 
+E E R B B 
+E E B B R 
+
+Step 20:
+B R R E E 
+R S R E E 
+B R B B R 
+E E R B B 
+E E B B R 
+
+Step 21:
+B R R E E 
+S R R E E 
+B R B B R 
+E E R B B 
+E E B B R 
+
+Step 22:
+B R R E E 
+B R R E E 
+S R B B R 
+E E R B B 
+E E B B R 
+
+Step 23:
+B R R E E 
+B R R E E 
+B R S B R 
+E E R B B 
+E E B B R 
+
+Step 24:
+B R R E E 
+B R R E E 
+B R B B R 
+E E R B B 
+E E S B R 
+
+Step 25:
+B R R E E 
+B R R E E 
+B R B B R 
+E E S B B 
+E E R B R 
+
+Step 26:
+B R R E E 
+B R S E E 
+B R B B R 
+E E R B B 
+E E R B R 
+
+Step 27:
+B R S E E 
+B R R E E 
+B R B B R 
+E E R B B 
+E E R B R 
+
+Step 28:
+B R B E E 
+B R R E E 
+B R S B R 
+E E R B B 
+E E R B R 
+
+Step 29:
+B R B E E 
+B R R E E 
+B S R B R 
+E E R B B 
+E E R B R 
+
+Step 30:
+B R B E E 
+B R R E E 
+B B R S R 
+E E R B B 
+E E R B R 
+
+Step 31:
+B R B E E 
+B R R E E 
+B B R B R 
+E E R S B 
+E E R B R 
+
+Step 32:
+B R B E E 
+B R R E E 
+B B R B R 
+E E R B S 
+E E R B R 
+
+Step 33:
+B R B E E 
+B R R E E 
+B B R B R 
+E E S B R 
+E E R B R 
+
+Step 34:
+B R B E E 
+B R R E E 
+B B R B R 
+E E B S R 
+E E R B R 
+
+Step 35:
+B R B E E 
+B R R E E 
+B B R B R 
+E E B B R 
+E E R S R 
+
+Step 36:
+B R B E E 
+B R R E E 
+B B R B R 
+E E B B R 
+E E S R R 
+
+Step 37:
+B R B E E 
+B R R E E 
+B B S B R 
+E E B B R 
+E E R R R 
+
+Step 38:
+B R B E E 
+B R R E E 
+B B B B R 
+E E S B R 
+E E R R R 
+
+Step 39:
+B R B E E 
+B R S E E 
+B B B B R 
+E E R B R 
+E E R R R 
+
+Step 40:
+B R B E E 
+B S R E E 
+B B B B R 
+E E R B R 
+E E R R R 
+
+Step 41:
+B R B E E 
+B B R E E 
+B S B B R 
+E E R B R 
+E E R R R 
+
+Step 42:
+B S B E E 
+B B R E E 
+B R B B R 
+E E R B R 
+E E R R R 
+
+Step 43:
+B B S E E 
+B B R E E 
+B R B B R 
+E E R B R 
+E E R R R 
+
+Step 44:
+B B B E E 
+B B R E E 
+B R S B R 
+E E R B R 
+E E R R R 
+
+Step 45:
+B B B E E 
+B B R E E 
+B R B S R 
+E E R B R 
+E E R R R 
+
+Step 46:
+B B B E E 
+B B R E E 
+B R B B R 
+E E R S R 
+E E R R R 
+
+Step 47:
+B B B E E 
+B B R E E 
+B R B B R 
+E E S R R 
+E E R R R 
+
+Step 48:
+B B B E E 
+B B S E E 
+B R B B R 
+E E R R R 
+E E R R R 
+
+Step 49:
+B B B E E 
+B B B E E 
+B R S B R 
+E E R R R 
+E E R R R 
+
+Step 50:
+B B B E E 
+B B B E E 
+B S R B R 
+E E R R R 
+E E R R R 
+
+Step 51:
+B B B E E 
+B B B E E 
+B B R S R 
+E E R R R 
+E E R R R 
+
+Step 52:
+B B B E E 
+B B B E E 
+B B S R R 
+E E R R R 
+E E R R R 
+

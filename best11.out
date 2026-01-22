@@ -1,0 +1,6220 @@
+Board Size: 11x11
+Nodes Expanded: 5917
+Solution Depth: 477
+Time: 0.028921s
+
+Solution Path:
+Step 0:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R S B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 1:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R S R B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 2:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R B R S B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 3:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R B R B S B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 4:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R B S B R B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 5:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R S B R B R B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 6:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R S R B R B R B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 7:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R S R B R B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 8:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R B R S R B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 9:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R B R B R S B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 10:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R B R B R B S B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 11:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R B R B S B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 12:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B R B S B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 13:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R B S B R B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 14:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R S B R B R B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 15:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+S R B R B R B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 16:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R S R B R B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 17:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R S R B R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 18:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R S R B R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 19:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R S R B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 20:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R S 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 21:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 22:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 23:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 24:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 25:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 26:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R S R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 27:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 28:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 29:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 30:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 31:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 32:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 33:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 34:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 35:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 36:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B S B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 37:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 38:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 39:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 40:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 41:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 42:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 43:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 44:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R S R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 45:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 46:
+R R R R R R E E E E E 
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 47:
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 48:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 49:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 50:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 51:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 52:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 53:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 54:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 55:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S B R 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 56:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B S B B 
+E E E E E B B B B B B 
+E E E E E B B B B B B 
+
+Step 57:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B S B B 
+E E E E E B B B B B B 
+
+Step 58:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B S B 
+E E E E E B B B B B B 
+
+Step 59:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B B 
+
+Step 60:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 61:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 62:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 63:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 64:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 65:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 66:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 67:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R S R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 68:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 69:
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 70:
+S R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 71:
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 72:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 73:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 74:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 75:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 76:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 77:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 78:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 79:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 80:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+
+Step 81:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B S B R 
+E E E E E B B B B B B 
+
+Step 82:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B S B B 
+
+Step 83:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B S B 
+
+Step 84:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B S 
+
+Step 85:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B R 
+
+Step 86:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 87:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 88:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 89:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 90:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 91:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 92:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 93:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+R S R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 94:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 95:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 96:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 97:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+S R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 98:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 99:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 100:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 101:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 102:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 103:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S B R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 104:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 105:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B S B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 106:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B S 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 107:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B S 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 108:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B R S 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 109:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 110:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 111:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 112:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 113:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 114:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+R S R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 115:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+S R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 116:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+S R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 117:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 118:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 119:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 120:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 121:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 122:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 123:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B S R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 124:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 125:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 126:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 127:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 128:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 129:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 130:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 131:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 132:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 133:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 134:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S R R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 135:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B S B R 
+E E E E E B B B B B R 
+E E E E E B B B B B R 
+
+Step 136:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B S B R 
+E E E E E B B B B B R 
+
+Step 137:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B S R 
+E E E E E B B B B B R 
+
+Step 138:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B S R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 139:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 140:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 141:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 142:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 143:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 144:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 145:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 146:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 147:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 148:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 149:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 150:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 151:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 152:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 153:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 154:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B S B R 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+
+Step 155:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B S R R 
+E E E E E B B B B B R 
+
+Step 156:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B S B R 
+
+Step 157:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B S R 
+
+Step 158:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B S R 
+E E E E E B B B B R R 
+
+Step 159:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B S R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 160:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 161:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 162:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 163:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 164:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 165:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 166:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 167:
+B R R R R R E E E E E 
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 168:
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 169:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 170:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 171:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 172:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 173:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 174:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 175:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 176:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B S R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 177:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B S B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 178:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B S R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 179:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B S R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 180:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B S R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 181:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 182:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 183:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 184:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 185:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 186:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 187:
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 188:
+B S R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 189:
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 190:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 191:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 192:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 193:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 194:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 195:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 196:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B S B B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 197:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B S B 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 198:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B S 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 199:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R S 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 200:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B S R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 201:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 202:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 203:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 204:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 205:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 206:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 207:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 208:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B S R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 209:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B S B R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 210:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 211:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 212:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 213:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 214:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B S B R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 215:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B S R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 216:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B S R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 217:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 218:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 219:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 220:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 221:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 222:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B S R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 223:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 224:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 225:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 226:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 227:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 228:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 229:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 230:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 231:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 232:
+B B R R R R E E E E E 
+B B R R R R E E E E E 
+B B S R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 233:
+B B R R R R E E E E E 
+B B S R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 234:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B S R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 235:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 236:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 237:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 238:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 239:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 240:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B S B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 241:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 242:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 243:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 244:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 245:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 246:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 247:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 248:
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B B S R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 249:
+B B S R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 250:
+B B B R R R E E E E E 
+B B S R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 251:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B S R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 252:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 253:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 254:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 255:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 256:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S B R R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 257:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B S B B R R 
+E E E E E B B B B R R 
+E E E E E B B B B R R 
+
+Step 258:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B S B B R R 
+E E E E E B B B B R R 
+
+Step 259:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B S B R R 
+E E E E E B B B B R R 
+
+Step 260:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B B R R 
+
+Step 261:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 262:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 263:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 264:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 265:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 266:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 267:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 268:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B S R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 269:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B S R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 270:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B S R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 271:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 272:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 273:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 274:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 275:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+
+Step 276:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B S B R R R 
+E E E E E B B B B R R 
+
+Step 277:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B S B B R R 
+
+Step 278:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B S B R R 
+
+Step 279:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B S R R 
+
+Step 280:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B R R R 
+
+Step 281:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 282:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 283:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 284:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 285:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 286:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R R S R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 287:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B R S R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 288:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B S R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 289:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B S B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 290:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B S R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 291:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 292:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 293:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 294:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S B R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 295:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 296:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B S B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 297:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B S R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 298:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B S R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 299:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B R S R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 300:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 301:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 302:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 303:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B R S R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 304:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B S R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 305:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B S R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 306:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 307:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 308:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 309:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 310:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B S R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 311:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 312:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 313:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B S B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 314:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B S R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 315:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R S R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 316:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B S B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 317:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B S R R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 318:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B S B R R R 
+E E E E E B B B R R R 
+E E E E E B B B R R R 
+
+Step 319:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B S B R R R 
+E E E E E B B B R R R 
+
+Step 320:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B S R R R 
+E E E E E B B B R R R 
+
+Step 321:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B R R R R 
+E E E E E B B B B R R 
+E E E E E B B S R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 322:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B R B S R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 323:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B S B R R R R 
+E E E E E B B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 324:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B B B B R R R R 
+E E E E E S B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 325:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R S E E E E E 
+B B B B B B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 326:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R S R E E E E E 
+B B B B B B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 327:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B B B B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 328:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B B B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 329:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S B B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 330:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B S B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 331:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R S R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 332:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 333:
+B B B R R R E E E E E 
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 334:
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 335:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 336:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 337:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R S B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 338:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E S B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 339:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E S B B R R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+
+Step 340:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E S B R R R R 
+E E E E E B B B R R R 
+
+Step 341:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E S B B R R R 
+
+Step 342:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B S B R R R 
+
+Step 343:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B S R R R 
+
+Step 344:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B S R R R 
+E E E E E B B R R R R 
+
+Step 345:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B R R R R 
+E E E E E R B B B R R 
+E E E E E B B S R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 346:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B S R R R 
+E E E E E R B B B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 347:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B S B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 348:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 349:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 350:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R S R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 351:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 352:
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 353:
+B B B S R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 354:
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 355:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 356:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 357:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 358:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E B B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 359:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 360:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B S B R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 361:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B S R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 362:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B S R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 363:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B S B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 364:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 365:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 366:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B R S R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 367:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 368:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 369:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 370:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B S R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 371:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 372:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 373:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 374:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 375:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 376:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B R S R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 377:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B S R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 378:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B S R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 379:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 380:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E B B R R R R 
+
+Step 381:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E S B R R R R 
+E E E E E B B R R R R 
+
+Step 382:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+
+Step 383:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 384:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 385:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 386:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 387:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 388:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+
+Step 389:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+
+Step 390:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B S R R R R 
+E E E E E R B R R R R 
+
+Step 391:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R S R R R R 
+
+Step 392:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E S R R R R R 
+
+Step 393:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 394:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 395:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 396:
+B B B B R R E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 397:
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 398:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 399:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 400:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+
+Step 401:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E S B R R R R 
+E E E E E R R R R R R 
+
+Step 402:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 403:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 404:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 405:
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 406:
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 407:
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 408:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 409:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 410:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 411:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B S R R R R 
+E E E E E R B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 412:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R S R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+
+Step 413:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R S R R R R 
+E E E E E R R R R R R 
+
+Step 414:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E S R R R R R 
+E E E E E R R R R R R 
+
+Step 415:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 416:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 417:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 418:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 419:
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B S R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 420:
+B B B B R B E E E E E 
+B B B B S B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 421:
+B B B B S B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 422:
+B B B B B S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 423:
+B B B B B B E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 424:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 425:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 426:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 427:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B S R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 428:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R S R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 429:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E S R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 430:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 431:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 432:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 433:
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B S R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 434:
+B B B B B B E E E E E 
+B B B B S B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 435:
+B B B B B B E E E E E 
+B B B B B S E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 436:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 437:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 438:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E S B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 439:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 440:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 441:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R S E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 442:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 443:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 444:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B S R B B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 445:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R S B R R R 
+E E E E E R B R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 446:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E R S R B R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 447:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E R B R S R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 448:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E R B S R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 449:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E S B R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 450:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E B S R R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 451:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E B B R R R R 
+E E E E E R S R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 452:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B R B B R R R 
+E E E E E B B R R R R 
+E E E E E S R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 453:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B S B B R R R 
+E E E E E B B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 454:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R R E E E E E 
+B B B B B B B B R R R 
+E E E E E S B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 455:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B R S E E E E E 
+B B B B B B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 456:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B E E E E E 
+B B B B S R E E E E E 
+B B B B B B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 457:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B S B E E E E E 
+B B B B R R E E E E E 
+B B B B B B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 458:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B S B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 459:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B B B E E E E E 
+B B B B S R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 460:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B S B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 461:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B S B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 462:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B S E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 463:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R S B B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 464:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B S B R R R 
+E E E E E R B R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 465:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E R S R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 466:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R R E E E E E 
+B B B B R B B B R R R 
+E E E E E S R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 467:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R S E E E E E 
+B B B B R B B B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 468:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R S B B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 469:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B R B S B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 470:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B E E E E E 
+B B B B S B R B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 471:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B S B E E E E E 
+B B B B R B R B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 472:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B S E E E E E 
+B B B B R B R B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 473:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R S R B R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 474:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B R S R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 475:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B R B S R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 476:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B S B R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
+Step 477:
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B B E E E E E 
+B B B B B S R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+E E E E E R R R R R R 
+
